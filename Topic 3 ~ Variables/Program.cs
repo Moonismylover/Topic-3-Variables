@@ -97,7 +97,7 @@
             // A constant variable cannot be changed after it is assigned a value.
             // It is used for values that should not be modified throughout the program.
 
-            const double tax = 1.13;
+            const double tax = 0.13;
             double item1Tax, item1Price = 5.99;
 
             item1Tax = item1Price * tax;
